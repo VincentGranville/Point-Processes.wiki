@@ -2,8 +2,8 @@ The textbook (Volume 1) is scheduled for publication in February 2022. It will b
 
 **Spreadsheets currently available**:
 
-* Statistical inference: [PB_inference.xlsx](https://ln5.sync.com/dl/f9a5175d0/pkytevbk-wsdj586t-c9vezugz-hjsr5jwd) 
+* Statistical inference: [PB_inference.xlsx](https://github.com/VincentGranville/Point-Processes/blob/main/Spreadsheets/PB_inference.xlsx) 
 
-For source code, data sets and other material, visit the main GitHub page, [here](https://github.com/VincentGranville/Point-Processes/blob/main/README.md). 
+For source code, data sets or to get the book, visit the main GitHub page, [here](https://github.com/VincentGranville/Point-Processes/blob/main/README.md). 
 
 
